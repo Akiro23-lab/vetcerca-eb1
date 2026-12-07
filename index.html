@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VetCerca · Reserva la cita de tu mascota</title>
+  <meta name="description" content="VetCerca: reserva citas veterinarias en 3 pasos en nuestras sedes de Lima.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Saltar al contenido</a>
+
+  <!-- Navegación global (web) -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="#/inicio" class="logo" aria-label="VetCerca, ir al inicio">
+        <span class="logo__mark" aria-hidden="true">V</span><span class="logo__text">VetCerca</span>
+      </a>
+      <nav class="mainnav" aria-label="Navegación principal">
+        <a href="#/inicio" data-nav="inicio">Inicio</a>
+        <a href="#/inicio#sedes" data-nav="clinicas">Clínicas</a>
+        <a href="#/inicio#servicios" data-nav="servicios">Servicios</a>
+        <a href="#/mascotas" data-nav="mascotas">Mis mascotas</a>
+        <a href="#/citas" data-nav="citas">Mis citas</a>
+      </nav>
+      <a href="#/reservar/1" class="btn btn--acc btn--sm topbar__cta">Reservar cita</a>
+      <div class="user" aria-label="Sesión de Lucía">
+        <span class="avatar" aria-hidden="true">LR</span><span class="user__name">Lucía</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#/inicio" class="logo logo--light"><span class="logo__mark" aria-hidden="true">V</span><span class="logo__text">VetCerca</span></a>
+      <div>
+        <p>Central de citas: (01) 640-2200 · citas@vetcerca.pe</p>
+        <p class="muted">© 2026 VetCerca. Red de clínicas veterinarias en Lima. Proyecto académico (caso de práctica).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Navegación móvil (tab bar) -->
+  <nav class="tabbar" aria-label="Navegación móvil">
+    <a href="#/inicio" data-tab="inicio"><span class="tabbar__ic" aria-hidden="true">⌂</span>Inicio</a>
+    <a href="#/citas" data-tab="citas"><span class="tabbar__ic" aria-hidden="true">▦</span>Citas</a>
+    <a href="#/reservar/1" data-tab="reservar" class="tabbar__fab"><span class="tabbar__plus" aria-hidden="true">+</span>Reservar</a>
+    <a href="#/mascotas" data-tab="mascotas"><span class="tabbar__ic" aria-hidden="true">♥</span>Mascotas</a>
+    <a href="#/perfil" data-tab="perfil"><span class="tabbar__ic" aria-hidden="true">●</span>Perfil</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
